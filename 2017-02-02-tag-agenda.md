@@ -6,6 +6,8 @@ Date: February 2, 2017
 
 Location: LBNL, building 90, room 1144.
 
+[Travel and lodging information.](Berkeley Travel and Lodging)
+
 <table class="table_with_header">
   <thead>
   <th>Time</th>
