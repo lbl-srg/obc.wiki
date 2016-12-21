@@ -142,4 +142,6 @@ Location: LBNL, building 90, room 1144.
   <td> 15:20 </td>
   <td> Adjourn
   </td>
+  <td>
+  </td>
 </tr>
