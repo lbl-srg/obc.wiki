@@ -6,7 +6,7 @@ Date: February 2, 2017
 
 Location: LBNL, building 90, room 1144.
 
-Call in will be available 8:30 to 10:00 and 12:00 to 3:00. See end of agenda for dial-in information.
+Call in will be available 8:30 to 10:00 and 12:00 to 3:00. See below agenda for dial-in information.
 
 [Travel and lodging information.](Berkeley Travel and Lodging)
 
