@@ -110,6 +110,9 @@ Call in will be available 8:30 to 10:00 and 12:00 to 3:00. See below agenda for 
   <td> Planning and next steps
     <ul>
       <li>
+        CEC funding
+      </li>
+      <li>
         Communications plan for the TAG (meetings, status, e-mail, etc.)
       </li>
       <li>
