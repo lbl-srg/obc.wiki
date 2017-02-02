@@ -51,7 +51,8 @@ Call in will be available 8:30 to 10:00 and 12:00 to 3:00. See below agenda for 
     </ul>
   </td>
   <td>
-    Michael Wetter
+    Michael Wetter.<br/>
+    <a href="https://github.com/lbl-srg/obc/blob/master/meetings/2017-02-02-tag/wetter-obc.pdf">Slides</a>.
   </td>
 </tr>
 <tr valign="top">
