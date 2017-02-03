@@ -6,6 +6,8 @@ Date: February 2, 2017
 
 Location: LBNL, building 90, room 1144.
 
+Slides are posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-02-02-tag
+
 Call in will be available 8:30 to 10:00 and 12:00 to 3:00. See below agenda for dial-in information.
 
 [Travel and lodging information.](Berkeley Travel and Lodging)
