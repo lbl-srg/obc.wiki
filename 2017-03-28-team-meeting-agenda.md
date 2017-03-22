@@ -2,7 +2,7 @@
 
 Participation at this meeting is by invitation only.
 
-Date: March 28, 2017
+Date: March 28, 2017, 10:30 - 12:00 Pacific Time
 
 Location: LBNL, building 90, room 3075.
 
