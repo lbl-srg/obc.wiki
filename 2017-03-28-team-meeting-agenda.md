@@ -40,7 +40,7 @@ Or an H.323/SIP room system:
      http://github.org/lbl-srg/modelica-buildings.
 
 2. Present and review CDL blocks (Jianjun)
-3. Proposal for point list (Milica)
+3. Proposal for point list (Milica, Michael). See http://obc.lbl.gov/specification/cdl.html#point-list
 4. Review economizer sequences (Milica, Brent)
 5. Other items
 
