@@ -39,7 +39,12 @@ Or an H.323/SIP room system:
    * Task 2.2: By Q4 (Sep 30, 17), release a version of the control library for secondary systems in Modelica on 
      http://github.org/lbl-srg/modelica-buildings.
 
-2. Present and review CDL blocks (Jianjun)
+2. Present and review CDL blocks (Jianjun).
+   
+   * See http://obc.lbl.gov/specification/cdl/latest/help/CDL.html
+   * For change requests, check https://github.com/lbl-srg/modelica-buildings/issues?q=is%3Aissue+is%3Aopen+label%3AOpenBuildingControl
+     If no related issue exists, open a new issue.
+
 3. Proposal for point list (Milica, Michael). See http://obc.lbl.gov/specification/cdl.html#point-list
 4. Review economizer sequences (Milica, Brent)
 5. Other items
