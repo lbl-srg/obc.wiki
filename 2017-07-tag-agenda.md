@@ -1,0 +1,33 @@
+# Agenda for Technical Advisory Group meeting
+
+Participation at this meeting is by invitation only.
+
+Date: TBD, July, 2017
+
+Slides will be posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-07-tag
+
+See below agenda for dial-in information.
+
+# Agenda items
+
+1. Status update: Upcoming deadlines, see https://github.com/lbl-srg/obc/tree/master/meetings/2017-07-tag-next-steps
+2. CDL: Need review and control vendor input.
+3. G36 implementation: Need review.
+4. Case study. Need a team member to identify building and contribute to study.
+
+
+# Minutes
+
+xxxx
+
+# Web conference information
+
+Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/j/6614042296
+
+Or Telephone:
+
+Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+
+Meeting ID: 661 404 2296
+
+International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
