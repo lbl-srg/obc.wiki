@@ -10,7 +10,7 @@ See below agenda for dial-in information.
 
 # Agenda items
 
-1. Status update: Upcoming deadlines, see https://github.com/lbl-srg/obc/tree/master/meetings/2017-07-tag-next-steps
+1. Status update: Upcoming deadlines, see https://github.com/lbl-srg/obc/wiki/2017-07-tag-next-steps
 2. CDL: Need review and control vendor input.
 3. G36 implementation: Need review.
 4. Case study. Need a team member to identify building and contribute to study.
