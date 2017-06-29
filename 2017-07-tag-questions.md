@@ -15,3 +15,12 @@ such as in Miami. Should
 How do control blocks such as for optimal start-up
 retrieve a signal for when the building
 switches next from unoccupied to occupied mode?
+
+## CDL
+
+Should we allow operations such as
+
+```modelica
+  parameter Real p = 10;
+  Continuous.Gain myGain(k=2*p);
+```
