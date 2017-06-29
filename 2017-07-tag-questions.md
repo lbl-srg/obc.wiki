@@ -22,6 +22,7 @@ Should we allow operations such as
 
 ```modelica
   parameter Real p = 10;
+  parameter Real p2 = p/2;
   Continuous.Gain myGain(k=2*p);
 ```
 
