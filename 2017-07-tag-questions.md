@@ -18,7 +18,7 @@ switches next from unoccupied to occupied mode?
 
 ## CDL
 
-Should we allow operations such as
+How are operation such as the one below implemented in control systems such as Eikon?
 
 ```modelica
   parameter Real dT = 2 "Hysteresis";
