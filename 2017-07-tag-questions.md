@@ -24,3 +24,5 @@ Should we allow operations such as
   parameter Real p = 10;
   Continuous.Gain myGain(k=2*p);
 ```
+
+We need a contact from control provider to get feedback on the [model of computation](http://obc.lbl.gov/specification/cdl.html#model-of-computation).
