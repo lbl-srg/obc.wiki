@@ -15,6 +15,11 @@ See below agenda for dial-in information.
    See also [TAG questions.](2017-07-tag-questions)
 3. G36 implementation: Need review.
 4. Case study. Need a team member to identify building and contribute to study.
+   For this case study, need to work on secondary system only.
+   A small system in terms of number of control loops, and a small building would be best suited.
+   The system should be well documented.
+   We like to share results from the case study in the open literature (the building could be made anonymous if needed).
+   (Primary system and facade will come later.)
 
 
 # Minutes
