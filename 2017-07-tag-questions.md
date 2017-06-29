@@ -21,9 +21,8 @@ switches next from unoccupied to occupied mode?
 Should we allow operations such as
 
 ```modelica
-  parameter Real p = 10;
-  parameter Real p2 = p/2;
-  Continuous.Gain myGain(k=2*p);
+  parameter Real dT = 2 "Hysteresis";
+  CDL.Logical.Hysteresis hys(uHig = 0, uLow = -2*dT) "Hysteresis block";
 ```
 
 We need a contact from control provider to get feedback on the [model of computation](http://obc.lbl.gov/specification/cdl.html#model-of-computation).
