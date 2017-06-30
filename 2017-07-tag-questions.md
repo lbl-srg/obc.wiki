@@ -21,8 +21,11 @@ switches next from unoccupied to occupied mode?
 How are operation such as the one below implemented in control systems such as Eikon?
 
 ```modelica
-  parameter Real dT = 2 "Hysteresis";
-  CDL.Logical.Hysteresis hys(uHig = 0, uLow = -2*dT) "Hysteresis block";
+   parameter Real pRel(unit="Pa") = 50 "Static pressure difference at damper";
+
+   CDL.Logical.Hysteresis hys(
+     uLow  = pRel-25,
+     uHigh = pRel+25) "Hysteresis for fan control";
 ```
 
 We need a contact from control provider to get feedback on the [model of computation](http://obc.lbl.gov/specification/cdl.html#model-of-computation).
