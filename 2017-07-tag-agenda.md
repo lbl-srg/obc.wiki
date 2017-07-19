@@ -27,20 +27,18 @@ See below agenda for dial-in information.
 
 1. Michael Wetter
 1. Paul Ehrlich
-
-Phil Haves
-
-Milica Grahovac
-Jianjun Hu
-Paul Switenski
-Jay Santos
-Brent Eubanks
-Gerry Hamilton
-Amir
-JPage
-KPERRIN
-Marina Sofos
-Jon Schoenfeld
+1. Philip Haves
+1. Jianjun Hu
+1. Milica Grahovac
+1. Paul Switenski
+1. Jay Santos
+1. Brent Eubanks 
+1. Gerry Hamilton
+1. Marina Sofos
+1. Jon Schoenfeld
+1. Amir
+1. JPage
+1. KPERRIN
 
 ## CDL basic blocks library
 
