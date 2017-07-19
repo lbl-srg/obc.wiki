@@ -21,7 +21,7 @@ See below agenda for dial-in information.
    (Primary system and facade will come later.)
 
 
-# Minutes [fixme: working version]
+# Minutes [fixme: mg working version]
 
 ## Attendees
 
@@ -85,6 +85,8 @@ G36 sequences meeting
 ## Upcoming milestones
 
 Performance assessment: Real building for a case study, ideally multizone - we’d model the AHU and use G36 sequences [modelica implementation].
+
+Steve: Research project 1747 (E+ and Contam). Contact Joe.
 
 Follow-up with Steve and Brent to identify an example
 
