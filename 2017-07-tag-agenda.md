@@ -27,6 +27,7 @@ See below agenda for dial-in information.
 
 1. Michael Wetter
 1. Paul Ehrlich
+1. Steven Taylor
 1. Philip Haves
 1. Jianjun Hu
 1. Milica Grahovac
@@ -37,7 +38,7 @@ See below agenda for dial-in information.
 1. Marina Sofos
 1. Jon Schoenfeld
 1. Amir
-1. JPage
+1. Janie Page
 1. KPERRIN
 
 ## CDL basic blocks library
