@@ -80,15 +80,19 @@ Deadlines: Mid September - release a first version of the library
 
 ## Follow-up items
 
-### CDL scoping meeting: August. The team agreed to identify suitable experts, ask for feedback, and organize a workshop.
+### CDL scoping meeting
 
-### G36 sequences scoping meeting: August. The team agreed to organize a workshop at Integral Group offices.
+In August. The team agreed to identify suitable experts, ask for feedback, and organize a workshop.
+
+### G36 sequences scoping meeting
+
+In August. The team agreed to organize a workshop at Integral Group offices.
 
 ## Upcoming milestones
 
-### Performance assessment:
+### Performance assessment
 
-    1. Real building for a case study, ideally multizone. Potential sources: Steve mentioned Research project 1747 (E+ and Contam). Phil offered to contact Joe.
+The team needs to identify a suitable real building for a case study, ideally multizone. Potential sources: Steve mentioned Research project 1747 (E+ and Contam). Phil offered to contact Joe.
 
 ### First release of the library - Mid September
 
