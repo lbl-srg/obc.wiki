@@ -23,7 +23,74 @@ See below agenda for dial-in information.
 
 # Minutes
 
-xxx
+## Attendees
+
+1. Michael Wetter
+1. Paul Ehrlich
+1. Philip Haves
+1. Jianjun Hu
+1. Milica Grahovac
+1. Paul Switenski
+1. Jay Santos
+1. Brent Eubanks 
+1. Gerry Hamilton
+1. Marina Sofos
+1. Jon Schoenfeld
+1. Amir
+1. JPage
+1. KPERRIN
+
+## CDL basic blocks library
+
+### Expert Validation 
+
+Team obtained feedback from ALC. Mark, Paul, and Brent offered to reach out for further feedback. The feedback is welcome in plain text and word format.
+
+The team went back to this issue later in the meeting and discussed options for cases where the vendor control coding language has a) extra blocks, b) lacks our blocks. The team also suggested to discuss the above and the usage of C code for the execution with external experts. Workshop in August got set as a target for the meeting.
+
+No further comments were received on the topic of basic blocks composed of other basic blocks.
+
+### Conditional removal of blocks and inputs
+
+Brent suggested a list of questions presented to the use, which essentially define the value of the boolean parameters that are used to turn certain features of the block on or off. He also suggested to avoid adding separate sequences. Paul agreed. Brent suggested to extend that functionality to include possibility of adding elements, such as humidifier, which are currently not a part of G36. This is likely related to the scoping issues discussed in the following section.
+
+Discussion on how other control vendors retrieve the zone state signal: Information provided by several external project partners - The decision is usually deterministic, based on schedule (ALC).
+
+### Discussion on numerical accuracy
+
+CLD does not implement it. The team agreed that it is not necessary.
+
+### Next steps
+
+Collect feedback from control vendors on the scope of the CDL basic block library by September 15.
+
+## Sequences Implementation
+
+### Expert Validation
+
+LBNL team requested validation and review on the level of atomic and composite sequences. The team discussed the best approach and agreed to organize a longer meeting for hands-on comparative review.
+
+The team agreed to using G36 PPR1 as our reference version of the guideline. Brent emphasized that some of the sequences, e.g. minimal ventilation logic, might undergo significant changes.
+
+### Scoping Issues
+
+The team agreed to organize a meeting with developers and key partners to obtain guidance on the scope of the G36 CDL library. Brent suggested Integral offices for the meeting and Jianjun offered to make a doodle for the meeting.
+
+Deadlines: Mid September - release a first version of the library
+
+## Follow-up items
+
+### CDL scoping meeting: August. The team agreed to identify suitable experts, ask for feedback, and organize a workshop.
+
+### G36 sequences scoping meeting: August. The team agreed to organize a workshop at Integral Group offices.
+
+## Upcoming milestones
+
+### Performance assessment:
+
+    1. Real building for a case study, ideally multizone. Potential sources: Steve mentioned Research project 1747 (E+ and Contam). Phil offered to contact Joe.
+
+### First release of the library - Mid September
 
 # Web conference information
 
