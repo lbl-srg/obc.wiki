@@ -65,15 +65,15 @@ CLD does not implement it. The team agreed that it is not necessary.
 
 Collect feedback from control vendors on the scope of the CDL basic block library by September 15.
 
-## Sequences Implementation
+## Sequences implementation
 
-### Expert Validation
+### Expert validation
 
 LBNL team requested validation and review on the level of atomic and composite sequences. The team discussed the best approach and agreed to organize a longer meeting for hands-on comparative review.
 
 The team agreed to using G36 PPR1 as our reference version of the guideline. Brent emphasized that some of the sequences, e.g. minimal ventilation logic, might undergo significant changes.
 
-### Scoping Issues
+### Scoping issues
 
 The team agreed to organize a meeting with developers and key partners to obtain guidance on the scope of the G36 CDL library. Brent suggested Integral offices for the meeting and Jianjun offered to make a doodle for the meeting.
 
