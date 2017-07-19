@@ -21,13 +21,16 @@ See below agenda for dial-in information.
    (Primary system and facade will come later.)
 
 
-# Minutes [fixme]
+# Minutes [fixme: working version]
 
 ## Attendees
 
 Michael Wetter
+
 Paul Ehrlich
+
 Phil Haves
+
 Milica Grahovac
 Jianjun Hu
 Paul Switenski
