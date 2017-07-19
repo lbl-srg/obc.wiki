@@ -4,7 +4,7 @@ Participation at this meeting is by invitation only.
 
 Date: July 19, 2017, 11am-1pm PDT
 
-Slides will be posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-07-tag
+Slides are posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-07-tag
 
 See below agenda for dial-in information.
 
