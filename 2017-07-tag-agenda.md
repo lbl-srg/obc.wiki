@@ -25,9 +25,8 @@ See below agenda for dial-in information.
 
 ## Attendees
 
-Michael Wetter
-
-Paul Ehrlich
+1. Michael Wetter
+1. Paul Ehrlich
 
 Phil Haves
 
