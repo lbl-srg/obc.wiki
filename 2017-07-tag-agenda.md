@@ -92,7 +92,7 @@ In August. The team agreed to organize a workshop at Integral Group offices.
 
 ### Performance assessment
 
-The team needs to identify a suitable real building for a case study, ideally multizone. Potential sources: Steve mentioned Research project 1747 (E+ and Contam). Phil offered to contact Joe.
+The team needs to identify a suitable real building for a case study, ideally multizone. Potential sources: Steve mentioned Research project 1747 (E+ and Contam). Phil offered to contact Joe Zhou.
 
 ### First release of the library - Mid September
 
