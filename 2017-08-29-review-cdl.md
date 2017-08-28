@@ -1,4 +1,4 @@
-# Agenda for Technical Advisory Group meeting
+# Agenda for CDL review meeting with control suppliers
 
 Date: August 29, 2017, 10am-12pm PDT.
 
