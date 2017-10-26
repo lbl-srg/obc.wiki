@@ -4,7 +4,7 @@ Participation at this meeting is by invitation only.
 
 Date: Nov 2, 2017, 9:00 to 10:30 Pacific Time
 
-Location: LBNL, building 90, room 1099. Attendance can be trough web conference, but if anyone likes to join in person, please send email to Shaylah (ssrigmaiden@lbl.gov) and let her know if you arrive by bus or need parking.
+Location: LBNL, building 90, room 1099. Attendance can be trough web conference, but if anyone likes to join in person, please send email to Shaylah (ssrigmaiden@lbl.gov) by Monday 10/30 COB. Please let her know your citizenship and whether you will arrive by bus or need parking.
 
 Slides will be posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-11-02-team
 
