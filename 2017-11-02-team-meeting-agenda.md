@@ -48,7 +48,7 @@ Or an H.323/SIP room system:
 
 5. Next steps (Michael)
 
-   * CDL export
+   * CDL export by Q6
    * Library of verification tests (required for M3.1 and M3.2)
    * Sequences for primary systems (to be aligned for next case study)
 
