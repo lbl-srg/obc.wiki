@@ -32,10 +32,10 @@ Or an H.323/SIP room system:
 
 ## Agenda
 
-1. Structure of Guideline 36 implementation. 9:00-9:10 (Jianjun & Milica)
-1. Discussion of case study. 9:10-9:55. (Michael)
-3. Updates to CDL 9:55-10:00 (Michael)
-4. Upcoming deadlines 10:00-10:10 (Michael)
+1. Structure of Guideline 36 implementation. See slides. 9:00-9:10 (Jianjun & Milica)
+1. Discussion of case study. See pdf report. 9:10-9:55. (Michael)
+3. Updates to CDL. See slides. 9:55-10:00 (Michael)
+4. Upcoming deadlines. See below. 10:00-10:10 (Michael)
 
 * M3.1 By Q5, demonstrate with an emulated control response that the controls verification can signal satisfied, undecided, and violated test results.
 * M3.2 By Q6, demonstrate with an actual measured control response that the controls verification can signal satisfied, undecided, and violated test results.
@@ -49,7 +49,7 @@ Or an H.323/SIP room system:
 5. Next steps (Michael) 10:10-10:25
 
    * CDL export by Q6
-   * Library of verification tests (Required for M3.1 and M3.2, some can be used from Guideline 36. Need prioritization.)
+   * Library of verification tests. See slides. (Required for M3.1 and M3.2, some can be used from Guideline 36. Need prioritization.)
    * Sequences for primary systems (to be aligned for next case study)
 
 5. Other feedback/discussion 10:25-10:30
