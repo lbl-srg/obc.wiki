@@ -56,8 +56,80 @@ Or an H.323/SIP room system:
 
 ## Participants
 
-xxx
+* Michael Wetter: LBNL
+* Gerry Hamilton: Stanford
+* Phil Haves: LBNL
+* David Pritchard: Arup
+* Paul Ehrlich: PNNL
+* Amy Shen: Arup
+* Mattiew Dahlhausen: Integral Group
+* Brent Eubanks: Integral Group
+* Mark Hydeman: Google
+* Jon Schoenfeld: Kodaro
+* David Blum: LBNL
+* Thierry Nouidui: LBNL
+* Milica Grahovac: LBNL
+* Jianjun Hu: LBNL
+
 
 ## Minutes
 
-xxx
+Phil mentioned that in Table 8.1 of the report, it would be good to
+differentiate the mechanical components and control components that
+need user effort. We should find an appropriate way to measure the
+complexity of implementing the new control.
+
+Phil also wants to understand why there is energy saving from G36
+sequences implementation. He suggested to have an internal discussion
+for a project regarding sequence validation. For this, Michael
+mentioned that it needs further resources or funding to conduct more
+complex analysis and validations. About the primary
+system control, Phil asked David Pritchard to see if it is possible to
+set up a phone call to discuss.
+
+Mark mentioned that G36 now has an official version for public review
+and comments. He would like to collect issues and comments, like the
+freeze protection problem showing from the study. He would want people
+send e-mail to him, for G36 PPR3. Paul mentioned that G36 may or may
+not treat freeze protection quite appropriate. Brent suggested to have
+someone from cold climate to raise the issue.  Mark also wanted the
+case study results and conclusions, to distribute them to larger
+interested groups and G36 committee. He also mentioned that there is
+one committee member have implemented some G36 sequence in his own
+projects.
+Michael suggested to have short slot during G36 meeting in
+Chicago to show this work.  Regarding the commission info for
+sequences verification, Mark suggested Michael to contact with Jay
+Santos. 
+
+Paul wants to see if it is possible to implement the
+comparison (baseline vs. G36 sequences) on-site. He also mentioned we
+can conduct a side-project to bring some of work Jessica is doing in
+PNNL. One complaint about G36 is its complexity.
+One interesting study would be that we can intentionally
+bring in some fault into control, and watch to see how baseline and
+G36 react. We can investigate both optimum and fault situations. The
+study can also show why the CDL tool is so valuable.  Paul wants to
+see it is possible to differentiate system operation problems, if it
+is caused by mechanical equipment problem or control sequence problem.
+
+Paul suggested to reformat the flow chart in the slide, to make it
+easier to follow.
+
+Brent wanted to understand how the error message
+regarding wrong connection works is generated. He is also quite
+curious to see that there is no much difference when there is load
+shift between zones. Michael explained that the control sequences
+might be able to compensate the disturbances from the non-uniform
+internal heat gain distribution.
+
+Brent suggested that it would be
+better to add the occupied shade to all plots.
+
+## Action items:
+
+Michael sends e-mail to Jay Santos asking for commission info, for sequences verification.
+
+Michael to schedule a TAG meeting.
+
+Phil to set up call with David regarding primary sequences.
