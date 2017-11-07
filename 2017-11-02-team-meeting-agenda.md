@@ -71,6 +71,7 @@ Or an H.323/SIP room system:
 * Milica Grahovac: LBNL
 * Jianjun Hu: LBNL
 
+Jay Santos and Steve Taylor were not able to attend.
 
 ## Minutes
 
