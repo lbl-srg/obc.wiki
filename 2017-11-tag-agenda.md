@@ -2,7 +2,7 @@
 
 Participation at this meeting is by invitation only.
 
-Date: November 20, 2017, 1pm-3pm PST
+Date: November 20, 2017, 1pm-3pm PST (web conference)
 
 Slides will be posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-11-tag
 
@@ -10,14 +10,14 @@ See below agenda for dial-in information.
 
 # Agenda items
 
-1. Review of case study where we tested an ASHRAE Guideline 36 control sequence. See http://obc.lbl.gov/specification/example.html
+Review of case study where we tested an ASHRAE Guideline 36 control sequence. See http://obc.lbl.gov/specification/example.html
 
- 1. Problem statement and methodology
- 1. Main results
- 1. Use beyond OpenBuildingControl project
- 1. Discussion of next case study (for summer/fall 2018)
+ 1. Problem statement and methodology.
+ 1. Main results.
+ 1. Applications beyond OpenBuildingControl project.
+ 1. Discussion of next case study (for summer/fall 2018).
 
-2. Discuss next steps, in particular export of control sequences for specification and for implementation in actual control systems.
+Discussion of next steps, in particular export of control sequences for specification and for implementation in actual control systems.
 
 
 # Minutes
