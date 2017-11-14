@@ -10,7 +10,8 @@ See below agenda for dial-in information.
 
 # Agenda items
 
-Review of case study where we tested an ASHRAE Guideline 36 control sequence. See http://obc.lbl.gov/specification/example.html
+Review of case study where we tested an ASHRAE Guideline 36 control sequence. See http://obc.lbl.gov/specification/example.html (as html format) or 
+https://github.com/lbl-srg/obc/blob/master/meetings/2017-11-tag/cdl_report.pdf (in pdf format).
 
  1. Problem statement and methodology.
  1. Main results.
