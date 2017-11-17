@@ -1,7 +1,5 @@
 # Agenda for Technical Advisory Group meeting
 
-Participation at this meeting is by invitation only.
-
 Date: November 20, 2017, 1pm-3pm PST (web conference)
 
 Slides will be posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-11-tag
