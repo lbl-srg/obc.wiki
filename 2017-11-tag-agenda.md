@@ -2,7 +2,8 @@
 
 Date: November 20, 2017, 1pm-3pm PST (web conference)
 
-Slides will be posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-11-tag
+Slides and report with the case study are
+posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-11-tag
 
 See below agenda for dial-in information.
 
