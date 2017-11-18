@@ -15,6 +15,7 @@ https://github.com/lbl-srg/obc/blob/master/meetings/2017-11-tag/cdl_report.pdf (
  1. Problem statement and methodology.
  1. Main results.
  1. Applications beyond OpenBuildingControl project.
+ 1. Verification tests
  1. Discussion of next case study (for summer/fall 2018).
 
 Discussion of next steps, in particular export of control sequences for specification and for implementation in actual control systems.
