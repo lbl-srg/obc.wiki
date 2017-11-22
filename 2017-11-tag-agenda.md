@@ -9,7 +9,7 @@ See below agenda for dial-in information.
 
 # Agenda items
 
-Review of case study where we tested an ASHRAE Guideline 36 control sequence. See http://obc.lbl.gov/specification/example.html (as html format) or 
+Review of case study where we tested an ASHRAE Guideline 36 control sequence. See http://obc.lbl.gov/specification/example.html (as html format) or
 https://github.com/lbl-srg/obc/blob/master/meetings/2017-11-tag/cdl_report.pdf (in pdf format).
 
  1. Problem statement and methodology.
@@ -38,7 +38,8 @@ Discussion of next steps, in particular export of control sequences for specific
 * Milica Grahovac
 
 ## Introduction
-Micheal gave an overview of the presentation and invited the TAG to discuss verification approach and future development after the presentation
+
+Michael gave an overview of the presentation and invited the TAG to discuss verification approach and future development after the presentation
 
 ## CDL Library
 
@@ -56,19 +57,24 @@ Michael presents the verification tool requirements: energy code regulation, set
 - metrics
 - previous work available, which might provide useful information: Paul brought up RP 1587 control quality factor [Alabama], Brent mentioned VAV performance assessment technique, ASHRAE initiated a RP that develops a test procedure
 
-Larger group discusses instabilities that exist within the G36 sequences themselves and bring up tuning. Michael concludes by reminding the TAG that tuning is a bigger problem outside of the scope of the project.
+Larger group discusses instabilities that exist within the G36 sequences themselves and brought up tuning. Michael concludes by reminding the TAG that tuning is a bigger problem outside of the scope of the project.
 
 ### Control design tool
 
 Michael seeks feedback from team on functional verification tool. Issues brought up while discussing the control design tool configuration:
 - Testing during commissioning
-- Tool selection: Paul elaborates on tools suggested in the presentation (validation Volttron, verification Sedona). Long discussion on the selection of appropriate tools developed. Michael expressed concern about limiting the project to any individual tool. Discussion developed on adaptation of CDL in old hardware or “revolutionizing” BAS to be extendable for grid integration, etc. Michael will reflect on this with Marina Sofos. Paul brings up semantic tagging. At this time TAG prioritizes translation to at least one commercial tool instead of facade and lighting controls.
+- Tool selection: Paul elaborates on tools suggested in the presentation (verification Volttron, closed loop control in Sedona). Long discussion on the selection of appropriate tools developed. Michael expressed concern about limiting the project to any individual tool. Discussion developed on adaptation of CDL in old hardware or "revolutionizing" BAS to be extendable for grid integration, etc. Paul said we could select a control platform that was upgraded or newly developed in the last few years, which would include Sedona, Schneider and Distech Controls, but the latter two are not open source. Michael will reflect on this and discuss with Marina Sofos.
 
-Michael shows timeline and seeks sequences on facade and primary systems. 
+Paul brings up semantic tagging.
+
+At this time TAG prioritizes translation to at least one commercial tool instead of facade and lighting controls.
+Facade control is most of the time proprietary and shipped with facade system.
+
+Michael shows timeline and seeks sequences on facade and primary systems.
 
 ## Action items
 
-Primary systems: Mark 1711 - Taylor engineering is about to collect sequences from various sources in about a year and a half, but they have some sequences. 
+Primary systems: ASHRAE 1711 - Taylor engineering is about to collect sequences from various sources in about a year and a half, but they have some sequences.
 
 Find more information on lighting and facade control systems, decide on implementation. Michael seeks proof of concept for one manufacturer.
 
