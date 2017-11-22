@@ -25,17 +25,17 @@ Discussion of next steps, in particular export of control sequences for specific
 
 ## Attendees
 
-Mark Hydeman
-Ira Goldschmidt
-Paul Ehrlich
-Charles Holleran
-Karen Perrin
-Gerry Hamilton
-Matthew Dahlhausen
-Philip Haves
-Jianjun Hu
-Michael Wetter
-Milica Grahovac
+* Mark Hydeman
+* Ira Goldschmidt
+* Paul Ehrlich
+* Charles Holleran
+* Karen Perrin
+* Gerry Hamilton
+* Matthew Dahlhausen
+* Philip Haves
+* Jianjun Hu
+* Michael Wetter
+* Milica Grahovac
 
 ## Introduction
 Micheal gave an overview of the presentation and invited the TAG to discuss verification approach and future development after the presentation
