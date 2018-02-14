@@ -21,7 +21,7 @@ https://github.com/lbl-srg/obc/blob/master/meetings/2017-11-tag/cdl_report.pdf (
 Discussion of next steps, in particular export of control sequences for specification and for implementation in actual control systems.
 
 
-# Draft Minutes
+# Minutes
 
 ## Attendees
 
