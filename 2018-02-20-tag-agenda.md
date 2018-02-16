@@ -18,12 +18,13 @@ International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686
 
 # Agenda items
 
-1. Brief overview about current status and upcoming tasks
-1. Next case study setup (for summer/fall 2018)
-1. Chiller sequences
+1. 1st case study and dissemination
+1. Guideline 36 release
+1. Next case study
+1. Chiller plant sequences
 1. CDL export
-1. Verification tests
-1. Summary of new action items and next steps
+1. Verification
+1. Timeline
 
 # Attendees
 
