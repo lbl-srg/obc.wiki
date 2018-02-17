@@ -2,7 +2,7 @@
 
 Date: February 20, 2018, 1pm-3pm PST (web conference)
 
-Slides will be posted at https://github.com/lbl-srg/obc/tree/master/meetings/2018-02-20-tag
+Slides are posted at https://github.com/lbl-srg/obc/tree/master/meetings/2018-02-20-tag
 
 # Web conference information
 
