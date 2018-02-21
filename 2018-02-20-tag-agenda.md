@@ -46,7 +46,7 @@ International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686
 1. Karen Perin
 1. Dave Robin
 1. Charles Holleran
-1. Rick S
+1. Rick Fixme
 1. David Prichard
 
 ## Case Study
