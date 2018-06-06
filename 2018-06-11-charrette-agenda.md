@@ -1,6 +1,6 @@
 temp
 
-# Agenda for Technical Advisory Group meeting
+# Agenda for Charrette 
 
 Participation at this meeting is by invitation only.
 
