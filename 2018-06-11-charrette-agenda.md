@@ -10,8 +10,6 @@ Slides are posted at {tba}
 
 See below agenda for dial-in information.
 
-[Travel and lodging information.](Berkeley Travel and Lodging)
-
 <table class="table_with_header">
   <thead>
   <th>Time</th>
