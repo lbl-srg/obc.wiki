@@ -60,81 +60,40 @@ See below agenda for dial-in information.
   <td> </td>
   <td> Input from practitioners </td>
   <td> Can content be separated from systems/sequences? </td>
+</tr>  <td> 10:30 </td>
+  <td> </td>
+  <td> Input from practitioners </td>
+  <td> Can content be separated from systems/sequences? </td>
+</tr>
+<tr valign="top">  
+  <td> 11:00 </td>
+  <td> Break </td>
+  <td> </td>
+  <td> </td>
+</tr>
+<tr valign="top">  
+  <td> 11:10 </td>
+  <td> Report back from Specifications Group </td>
+  <td> </td>
+  <td> </td>
 </tr>
 <tr valign="top">
-  <td> 10:30 </td>
-  <td> Workshop
-    <ul>
-    <li>
-      Each group (design, contracting, commissioning, operations) to document the process involved with taking controls sequences from owner's inputs through operations.
-    </li>
-    <li>
-      Identify which steps are essential which are flexible, consistency across group interfaces (e.g. from design to contracting to commissioning to documenting and supporting ongoing operations – and what about control system updates?)
-    </li>
-    </ul>
-  </td>
-  <td>
-    Paul Ehrlich
-  </td>
+  <td> 11:30 </td>
+  <td> Report back from Performance Analysis Group </td>
+  <td> </td>
+  <td> </td>
 </tr>
-<tr valign="top">
+<tr valign="top">  
+  <td> 11:30 </td>
+  <td> Next steps </td>
+  <td> </td>
+  <td> </td>
+</tr>
+<tr valign="top">  
   <td> 12:00 </td>
-  <td> Working lunch and workshop
-    <ul>
-      <li>
-        Report back from the four groups (5 minutes each) – option to call back in if available – then discussion of any discrepancies between groups to ensure development of consistent package useful at all stages. 
-      </li>
-      <li>
-        Goal is detailed step by step process that describes how control system developed from specification and design, submittal, installation, programming, commissioning, as-built, daily operations, upgrades and support.
-      </li>
-      <li>
-        Identify key elements or aspects of design of tool that are must have's in final product.
-      </li>
-   </ul>
-  </td>
-  <td>
-    Workshop group leaders
-  </td>
-</tr>
-<tr valign="top">
-  <td> 1:00 </td>
-  <td> Planning and next steps
-    <ul>
-      <li>
-        CEC funding
-      </li>
-      <li>
-        Communications plan for the TAG (meetings, status, e-mail, etc.)
-      </li>
-      <li>
-        CDL conversion tools
-      </li>
-      <li>
-        Existing tool sets being used by vendors
-      </li>
-      <li>
-        Plans for future calls and meetings 
-      </li>
-    </ul>
-  </td>
-  <td>
-    All
-  </td>
-</tr>
-<tr valign="top">
-  <td> 2:30 </td>
-  <td> Closing remarks
-  </td>
-  <td>
-    Phil Haves and Michael Wetter
-  </td>
-</tr>
-<tr valign="top">
-  <td> 3:00 </td>
-  <td> Adjourn
-  </td>
-  <td>
-  </td>
+  <td> End </td>
+  <td> </td>
+  <td> </td>
 </tr>
 </table>
 
