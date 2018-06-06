@@ -14,64 +14,52 @@ See below agenda for dial-in information.
 
 <table class="table_with_header">
   <thead>
+  <th>Time</th>
   <th>Whole Group</th>
   <th>Performance Group</th>
   <th>Additional Functionality Group</th>
   </thead>
 <tr valign="top">
   <td> 9:00 </td>
-  <td> Coffee
-  </td>
-  <td>
-    All
-  </td>
+  <td> Introductions/Welcome </td>
+  <td> </td>
+  <td> </td>
 </tr>
 <tr valign="top">
-  <td> 8:30 </td>
-  <td> Introductions
-  </td>
-  <td>
-    Jay Santos, Paul Ehrlich
-  </td>
+  <td> 9:10 </td>
+  <td> Overview of OBC and challenges </td>
+  <td> </td>
+  <td> </td>
 </tr>
 <tr valign="top">
-  <td> 9:00 </td>
-  <td> Project overview
-  </td>
-  <td>
-    Phil Haves
-  </td>
-</tr>
-<tr valign="top">
-  <td> 9:15 </td>
-  <td> <a href="http://obc.lbl.gov/specification">Control Description Language</a>
-    <ul>
-      <li>Use cases and requirements</li>
-      <li>What is CDL?</li>
-      <li>Sequence specification</li>
-      <li>Verification test</li>
-    </ul>
-  </td>
-  <td>
-    Michael Wetter.<br/>
-    <a href="https://github.com/lbl-srg/obc/blob/master/meetings/2017-02-02-tag/wetter-obc.pdf">Slides</a>.
-  </td>
-</tr>
-<tr valign="top">
-  <td> 9:50 </td>
-  <td> Set up break-out groups
-  </td>
-  <td>
-    
-  </td>
+  <td> 9:55 </td>
+  <td> Breakout to Performance Analysis and Specification Groups </td>
+  <td> </td>
+  <td> </td>
 </tr>
 <tr valign="top">
   <td> 10:00 </td>
-  <td> Break
-  </td>
-  <td>
-    
-  </td>
+  <td> </td>
+  <td> Detailed problem statement </td>
+  <td>  	Detailed problem statement </td>
+</tr>
+<tr valign="top">
+  <td> 10:10 </td>
+  <td> </td>
+  <td> Current analysis practice</td>
+  <td>  	Content requirements </td>
+</tr>
+<tr valign="top">
+  <td> 10:20 </td>
+  <td> </td>
+  <td> LBNL team 'straw man' </td>
+  <td> Sources for content </td>
+</tr>
+<tr valign="top">
+  <td> 10:30 </td>
+  <td> </td>
+  <td> Input from practitioners </td>
+  <td> Can content be separated from systems/sequences? </td>
 </tr>
 <tr valign="top">
   <td> 10:30 </td>
