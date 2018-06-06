@@ -31,7 +31,7 @@ See below agenda for dial-in information.
 </tr>
 <tr valign="top">
   <td> 9:55 </td>
-  <td> Breakout to Performance Analysis and Specification Groups </td>
+  <td> Breakout to performance analysis and specification groups </td>
   <td> </td>
   <td> </td>
 </tr>
@@ -39,13 +39,13 @@ See below agenda for dial-in information.
   <td> 10:00 </td>
   <td> </td>
   <td> Detailed problem statement </td>
-  <td>  	Detailed problem statement </td>
+  <td> Detailed problem statement </td>
 </tr>
 <tr valign="top">
   <td> 10:10 </td>
   <td> </td>
   <td> Current analysis practice</td>
-  <td>  	Content requirements </td>
+  <td> Content requirements </td>
 </tr>
 <tr valign="top">
   <td> 10:20 </td>
@@ -71,18 +71,18 @@ See below agenda for dial-in information.
 </tr>
 <tr valign="top">  
   <td> 11:10 </td>
-  <td> Report back from Specifications Group </td>
+  <td> Report back from specifications group </td>
   <td> </td>
   <td> </td>
 </tr>
 <tr valign="top">
   <td> 11:30 </td>
-  <td> Report back from Performance Analysis Group </td>
+  <td> Report back from performance analysis group </td>
   <td> </td>
   <td> </td>
 </tr>
 <tr valign="top">  
-  <td> 11:30 </td>
+  <td> 11:50 </td>
   <td> Next steps </td>
   <td> </td>
   <td> </td>
