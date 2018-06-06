@@ -58,11 +58,7 @@ See below agenda for dial-in information.
   <td> </td>
   <td> Input from practitioners </td>
   <td> Can content be separated from systems/sequences? </td>
-</tr>  <td> 10:30 </td>
-  <td> </td>
-  <td> Input from practitioners </td>
-  <td> Can content be separated from systems/sequences? </td>
-</tr>
+</tr>  
 <tr valign="top">  
   <td> 11:00 </td>
   <td> Break </td>
