@@ -14,12 +14,12 @@ See below agenda for dial-in information.
 
 <table class="table_with_header">
   <thead>
-  <th>Time</th>
-  <th>Description</th>
-  <th>Presenter</th>
+  <th>Whole Group</th>
+  <th>Performance Group</th>
+  <th>Additional Functionality Group</th>
   </thead>
 <tr valign="top">
-  <td> 8:00 </td>
+  <td> 9:00 </td>
   <td> Coffee
   </td>
   <td>
