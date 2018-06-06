@@ -1,16 +1,14 @@
-temp
-
 # Agenda for Charrette 
 
 Participation at this meeting is by invitation only.
 
-Date: February 2, 2017
+Date: June 11, 2018
 
 Location: LBNL, building 90, room 1144.
 
-Slides are posted at https://github.com/lbl-srg/obc/tree/master/meetings/2017-02-02-tag
+Slides are posted at {tba}
 
-Call in will be available 8:30 to 10:00 and 12:00 to 3:00. See below agenda for dial-in information.
+See below agenda for dial-in information.
 
 [Travel and lodging information.](Berkeley Travel and Lodging)
 
@@ -154,12 +152,4 @@ Call in will be available 8:30 to 10:00 and 12:00 to 3:00. See below agenda for 
 
 <h2>Web conference information</h2>
 
-Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/j/6614042296
-
-Or Telephone:
-
-Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
-
-Meeting ID: 661 404 2296
-
-International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
+{tba}
