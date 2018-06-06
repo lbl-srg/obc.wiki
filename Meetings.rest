@@ -1,6 +1,7 @@
 Meetings
 ========
 
+* `Charrette, June 11, 2018. <2018-06-11-charrette-agenda>`_
 * `Technical Advisory Group meeting, February 20, 2018. <2018-02-20-tag-agenda>`_
 * `Technical Advisory Group meeting, November 20, 2017. <2017-11-tag-agenda>`_
 * `Team meeting, November 2, 2017. <2017-11-02-team-meeting-agenda>`_
