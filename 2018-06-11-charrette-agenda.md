@@ -4,7 +4,7 @@ Participation at this meeting is by invitation only.
 
 Date: June 11, 2018
 
-Location: LBNL, building 90, room 1144.
+Location: SF; 560 Mission St. Suite. 700
 
 Slides are posted at {tba}
 
