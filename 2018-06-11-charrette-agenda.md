@@ -6,7 +6,7 @@ Date: June 11, 2018
 
 Location: SF; 560 Mission St. Suite. 700
 
-Slides are posted at {tba}
+Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2018-06-11-charrette/obc_overview.pdf
 
 See below agenda for dial-in information.
 
