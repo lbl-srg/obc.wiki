@@ -93,4 +93,23 @@ See below agenda for dial-in information.
 
 <h2>Web conference information</h2>
 
-{tba}
+<h3>Performance group</h3>
+<pre>
+https://lbnl.zoom.us/j/750693921 
+
+1 669 900 6833 or +1 646 558 8656 
+    Meeting ID: 750 693 921
+    International numbers available: https://zoom.us/u/oRJSpnOD 
+</pre>
+<h3>Additional functionality group</h3>
+<pre>
+https://lbnl.zoom.us/j/6614042296
+
+Or iPhone one-tap :
+US: +16465588656,,6614042296# or +16699006833,,6614042296# 
+Or Telephone:
+Dial(for higher quality, dial a number based on your current location): 
+US: +1 646 558 8656 or +1 669 900 6833 
+Meeting ID: 661 404 2296
+International numbers available: https://zoom.us/u/w8m8F
+</pre>
