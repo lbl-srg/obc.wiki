@@ -4,7 +4,7 @@ Participation at this meeting is by invitation only.
 
 Date: June 11, 2018
 
-Location: SF; 560 Mission St. Suite. 700
+Location: [SF; 560 Mission St. Suite. 700](https://goo.gl/maps/QN9KrwfKaZo)
 
 Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2018-06-11-charrette/obc_overview.pdf
 
