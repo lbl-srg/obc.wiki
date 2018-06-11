@@ -4,7 +4,7 @@ Participation at this meeting is by invitation only.
 
 Date: June 11, 2018
 
-Location: [SF; 560 Mission St. Suite. 700](https://goo.gl/maps/QN9KrwfKaZo)
+Location: [Arup SF Office - 560 Mission, Suite 700, San Francisco, CA  94105, Yosemite Conference Room](https://goo.gl/maps/x5aZMYUyaPQ2)
 
 Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2018-06-11-charrette/obc_overview.pdf
 
@@ -17,6 +17,12 @@ See below agenda for dial-in information.
   <th>Performance Group</th>
   <th>Additional Functionality Group</th>
   </thead>
+<tr valign="top">
+  <td> 8:45 </td>
+  <td> Coffee and Pastries </td>
+  <td> </td>
+  <td> </td>
+</tr>
 <tr valign="top">
   <td> 9:00 </td>
   <td> Introductions/Welcome </td>
