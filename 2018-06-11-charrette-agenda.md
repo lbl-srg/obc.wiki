@@ -172,61 +172,64 @@ Phil introduces the open questions in the field of building energy/controls mode
 
 The discussion touched upon the following items (see below for details):
 
-- conventional buildings
+- conventional buildings (bulk of new construction)
 - lots of potential lies in retrofits
 - model complexity
 - simulation time
 - level of detail (utilization stage)
-- modeling for loop control
+- modeling for loop control?
 - current practice includes 3 models - load, system design and a separate code compliance model
+- approach to load modeling
+- self-fixing logic
+- scenario runs and presenting optimal solutions to customers
+- energy model validation
+- control sequence model validation - current practice
+- new interest in energy models due to metering based incentives
+- where do the savings come from?
 
 Allan emphasizes that most buildings are conventional/average (refers to equipment and sequences implemented).
 
-Erik K talks about retrofits - most of the savings are related to sequence and equipment savings (e.g. different fan curve). Allan talks about increasingly complex models during design. E.g. how does a piece of equipment improve the performance in reference to the baseline equipment, under the same building load. Allan points out the simulation time. Erik brings up the issue with the lack of pressure variable in currently available models. Steve's view is that modeling is not needed for loop control. He explains that 90% of savings potential can be identified with methods more rudimentary and much faster than simulation, while the time spent on the last 10% (simulation level of detail) can be costly. Steve talks about a need to create 3 models during design: a load model, a separate model to satisfy Title 24, and the energy model for the equipment design. He mentions how user behavior models tend to be too complex. In terms of design, the practitioners tend to use the 60.1 floor plan, rather than the baseline load shapes. Steve: DC 62 compliance - realistic schedule with randomness.  Steve: logic that is flexible that will fix itself (mg - what kind of rules do we give it). Running scenarios (Neil)? As an answer, Steve talks about optimization.  Sizing issues. Energy model validation. Erik talk about using modeling more to demonstrate scenarios than to come to an optimum. 
+Erik K talks about retrofits - most of the savings are related to sequence and equipment savings (e.g. different fan curve). Allan talks about increasingly complex models during design. E.g. how does a piece of equipment improve the performance in reference to the baseline equipment, under the same building load. Allan points out the simulation time. Erik brings up the issue with the lack of pressure variable in currently available models. Steve's view is that modeling is not needed for loop control. He explains that 90% of savings potential can be identified with methods more rudimentary and much faster than simulation, while the time spent on the last 10% (simulation level of detail) can be costly. Steve talks about a need to create 3 models during design: a load model, a separate model to satisfy Title 24, and the energy model for the equipment design. He mentions how user behavior models tend to be too complex. In terms of design, the practitioners tend to use the 60.1 floor plan, rather than the baseline load shapes. He adds that it would be great to have logic able to fix itself. Neil and Erik bring up the ability to run scenarios using simulation. In response, Steve talks about optimization. Discussion continues on sizing and energy model validation.
 
-Phil talked about “the rest of the industry”, sequences that are not out of a box… Santosh: no need for detailed loop operation. Steve: what is a gist of the sequence. Allan - some kind of specs model - validate the intuitive design. How does that work if you go into the new territory? 
+Philip H talks about “the rest of the industry” sequences that are not out of a box. Philip S also states that there is no need for detailed loop simulation and Steve adds that the validation tests need to capture only "a gist of the sequence". Allan brings up some kind of specs model - to help validate the intuitive design, especially in the new territory.
 
-Neil - meter base incentives. Regression models. 
-
-
-My takes: 
-Verification tests: single point - a changes, does b change, rather than full trajectory. 
-Faster models - point out what measure carries the most savings
-Retrofits vs. new design.
+Neil mentions future need for models due to meter based incentives - maybe regression models. 
 
 ## Content Group
 
-{add content}
+{add notes}
 
-## Conclusion/Reporting back
+## Conclusion/Reporting back from both groups
 
-Mark about ASHRAE: dry side sequences 3rd public review got voted out for publication. 
+Mark updates on ASHRAE G36: dry side sequences 3rd public review got voted out for publication.
 
 Design group:
-Paul: steps needed on the design side: develop and manage a library of sequences, G36 or other. Black box sequences (e.g. optimal start)
-Findings:
-- Improve performance, risk management
+Paul talks about steps needed on the design side: develop and manage a library of sequences, G36 and non-G36 sequences, and an approach to black box sequences (e.g. optimal start).
+
+Topics:
+- improved performance
+- risk management
 - English language description
-- Sequence modification
-- Dealing with parameters
-- Black box (DR, optimal start, trend logging
-- Workflow with CDL preconfigured sequences
+- approach to sequence modification
+- exposing parameters to users
+- black box algorithms (demand response, optimal start, trend logging)
+- workflow with CDL preconfigured sequences
 
 Phil reports from the performance group:
-- Local loop simulation
-- Conventional buildings - decrease design and commissioning effort
-- Simulation as a tool to inform the design - the role of control simulation: ability to compare different sequences
+- opinions on local loop simulation
+- conventional buildings - decrease design and commissioning effort
+- simulation as a tool to inform the design - the role of control simulation: ability to compare performance of different sequences
 
+Comments:
 Brent - make the controls tool such that with a few multiple choice selections the design engineer can put together the control program.
-Paul - how do bits and pieces of the tool get adopted over time - how does the industry move
-Jim suggests that the sequences should be tested on real buildings 
+Paul - on the issue of how bits and pieces of the tool get adopted over time
+Jim - suggests that the sequences should be tested on real buildings 
 Allan - Unit (before deployment) and integration (in real physical systems) testing
-
 
 ## Follow-up items
 
 Participant feedback
-Case study 
+Case study (Oracle) 
 TAG in a few months
 
 
