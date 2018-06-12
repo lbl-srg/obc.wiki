@@ -229,7 +229,9 @@ Allan - Unit (before deployment) and integration (in real physical systems) test
 ## Follow-up items
 
 Participant feedback
-Case study (Oracle) 
+
+Case study (Oracle)
+
 TAG in a few months
 
 
