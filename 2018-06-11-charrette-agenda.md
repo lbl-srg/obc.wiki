@@ -1,4 +1,4 @@
-# Agenda for Charrette 
+# Agenda for Charrette
 
 Participation at this meeting is by invitation only.
 
@@ -101,21 +101,21 @@ See below agenda for dial-in information.
 
 <h3>Performance group</h3>
 <pre>
-https://lbnl.zoom.us/j/750693921 
+https://lbnl.zoom.us/j/750693921
 
-1 669 900 6833 or +1 646 558 8656 
+1 669 900 6833 or +1 646 558 8656
     Meeting ID: 750 693 921
-    International numbers available: https://zoom.us/u/oRJSpnOD 
+    International numbers available: https://zoom.us/u/oRJSpnOD
 </pre>
 <h3>Additional functionality group</h3>
 <pre>
 https://lbnl.zoom.us/j/6614042296
 
 Or iPhone one-tap :
-US: +16465588656,,6614042296# or +16699006833,,6614042296# 
+US: +16465588656,,6614042296# or +16699006833,,6614042296#
 Or Telephone:
-Dial(for higher quality, dial a number based on your current location): 
-US: +1 646 558 8656 or +1 669 900 6833 
+Dial(for higher quality, dial a number based on your current location):
+US: +1 646 558 8656 or +1 669 900 6833
 Meeting ID: 661 404 2296
 International numbers available: https://zoom.us/u/w8m8F
 </pre>
@@ -193,11 +193,43 @@ Erik K talks about retrofits - most of the savings are related to sequence and e
 
 Philip H talks about “the rest of the industry” sequences that are not out of a box. Philip S also states that there is no need for detailed loop simulation and Steve adds that the validation tests need to capture only "a gist of the sequence". Allan brings up some kind of specs model - to help validate the intuitive design, especially in the new territory.
 
-Neil mentions future need for models due to meter based incentives - maybe regression models. 
+Neil mentions future need for models due to meter based incentives - maybe regression models.
 
 ## Content Group
 
-{add notes}
+The key feedback from the content group is summarized as follows:
+
+CDL need to allow for "hooks" that enable obtaining external data, such as
+price signals from a web server.
+
+There should be training to allow others to develop control libraries.
+
+There should be a site that hosts libraries.
+
+Many mechanical engineers cannot edit or create control block diagrams, or implement sequences
+in general. Therefore, CDL should allow a mechanical engineer to overwrite the English language documentation,
+and then CDL should flag that the corresponding block diagram is no longer consistent with the
+English language. A control provider can then implement the block diagram for this part
+of the sequence.
+
+English language is critical for contractual purposes, at least during a transition period.
+As insurance companies need to sign of on the work, and hence it cannot be experimental.
+
+CDL need to specify what happens in non-normal events, e.g., no power, fire alarm, and who is notified (PI, building engineer, ...). Some sequences for non-normal events are hardwired, some software, but they need to be documented. Examples include
+
+- Alarm processing
+- Optimum start
+- Time schedules.
+
+For hardwired sequences, may be able to flag which blocks have a mechanical equivalent.
+
+Provide standard blocks for special functions such as optimal start up. Provide blocks
+with math implementation so vendors can implement it.
+
+Control spec builder and Eikon Builder is often not used by control engineer if changes are needed. Control implementer often starts with implementation from other projects
+as this is faster.
+
+Instantiating a CDL sequence should be done through a check-box driven sequence selector.
 
 ## Conclusion/Reporting back from both groups
 
@@ -223,7 +255,7 @@ Phil reports from the performance group:
 Comments:
 Brent - make the controls tool such that with a few multiple choice selections the design engineer can put together the control program.
 Paul - on the issue of how bits and pieces of the tool get adopted over time
-Jim - suggests that the sequences should be tested on real buildings 
+Jim - suggests that the sequences should be tested on real buildings
 Allan - Unit (before deployment) and integration (in real physical systems) testing
 
 ## Follow-up items
@@ -233,7 +265,3 @@ Participant feedback
 Case study (Oracle)
 
 TAG in a few months
-
-
-
-
