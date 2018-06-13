@@ -204,7 +204,7 @@ price signals from a web server.
 
 There should be training to allow others to develop control libraries.
 
-There should be a site that hosts libraries.
+There should be a site that hosts control sequence libraries.
 
 Many mechanical engineers cannot edit or create control block diagrams, or implement sequences
 in general. Therefore, CDL should allow a mechanical engineer to overwrite the English language documentation,
