@@ -43,7 +43,6 @@ Or an H.323/SIP room system:
 1. Mark Hydeman, Google
 1. Rich Rockwood, Oracle
 1. Lyn Gomes, kW Engineering
-1. (Who was the woman on the call?)
 1. Janie Page
 1. Michael Wetter
 1. Jianjun He
