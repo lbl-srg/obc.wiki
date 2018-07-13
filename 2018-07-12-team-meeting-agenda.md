@@ -33,6 +33,8 @@ Or an H.323/SIP room system:
 1. case study update
 1. next steps
 
+# Minutes
+
 ## Participants
 
 1. David Pritchard, Arup
@@ -47,7 +49,7 @@ Or an H.323/SIP room system:
 1. Jianjun He
 1. Milica Grahovac
 
-## Agenda
+## Presentation
 
 Michael goes through the presentation.
 
@@ -74,11 +76,12 @@ Michael goes through the presentation.
 *	Similar validation test set up planned for Oracle case study with the primary system control sequences.
 6.	next steps
 
-Team discussion
+## Team discussion
 
 Difficulty is judging how well data matches. New code from team:  Band around time series calculated then look at new time series band to see if it stays within tolerance set.  If signal switching gets delayed, the tool will capture it. Looking to release it as open source soon.
 Will this show problem in communication system?  No, that is separate from this. This shows what goes in/comes out of control sequence.
 What about time delays built into system (e.g. numerous 1-minute blips)?  Can system sort these out so false positives can be minimized?  Yes – there are tight tolerances – on time sequence and on required accuracy. Can be set as needed to catch these, based on system response times.  Guidance on time and value of tolerances to be developed in future using sample data from real operations.
+
 Case study discussion:
 Tour end of June by Oracle/SunBelt controls.  Trending data from low to high load (to both chillers in use).  Trend data now being analyzed as are control sequences.  Have 1-minute interval trend data for 12 hours, several stages recorded based on one economizer, two chillers.  Chiller staging does not yet include water side economizer staging but working on this so can be used in future case study. Testing open and closed cycles.
 Water side economizer sequence exists in real buildings, but information sent to team did not include this.  Latest 1711 sequence would be of interest to team, if available.  Actual sequence implemented is needed for case study, but wider need is to populate library with sequences used in real life (guideline 36 sequences).  Differences between 1711 draft and Oracle not huge but knowing when to implement economizer is key, based on measurable data (wet and dry bulb temps).  This is more detailed and is in development.  This is of interest to team when available.
@@ -87,7 +90,8 @@ Data files as Excel vs CSV?  Not a big deal; easily converted.
 Status:  Just over one year to go.  Behind on control sequences for primary systems.  Need code review and more detailed economizer model.  Also case study is still on target to complete by end of August, but this is tight.  MW on vacation beginning next week, but work can continue. 
 Market transformation picked up by ARUP; expect report soon for DOE review.
 Staffing down but working to hire new people.
-QUESTIONS
+
+Questions:
 Fault diagnosis in code?  Not yet. Discussed with NIST – planned to be added to Guideline 36, but not yet included because not clear how much detail/tuning required from specific buildings.  Since not yet in Guideline 36 for VAV boxes; air handler has fault detection. 
 Not sure if sufficient resources in project to implement this.
 Is sequence tuned properly?  Lack thresholds to apply.  (Is equipment short cycling, is hunting going on?) Tests can be codified if needed to test, based on guidance received.
