@@ -26,11 +26,11 @@ Or an H.323/SIP room system:
 
 ## Agenda
 
-1. upcoming deadlines (10 min)
-1. verification of control sequences (15 min)
-1. implementation of control sequences for primary systems (10 min)
-1. case study (10 min)
-1. commercialization plan (30 min)
+1. upcoming deadlines (Michael, 10 min)
+1. verification of control sequences (Michael, 15 min)
+1. implementation of control sequences for primary systems (Milica, 10 min)
+1. case study (Milica, 10 min)
+1. commercialization plan (Phil, 30 min)
 1. next steps (5 min)
 
 # Minutes
