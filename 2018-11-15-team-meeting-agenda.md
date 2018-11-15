@@ -24,14 +24,18 @@ Or an H.323/SIP room system:
 
     SIP: 6614042296@zoomcrc.com
 
+## Slides
+
+Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2018-11-15-team/2018-11-15-obc-team-meeting.pdf
+
 ## Agenda
 
-1. upcoming deadlines (Michael, 10 min)
-1. verification of control sequences (Michael, 15 min)
-1. implementation of control sequences for primary systems (Milica, 10 min)
-1. case study (Milica, 10 min)
-1. commercialization plan (Phil, 30 min)
-1. next steps (5 min)
+1. Upcoming deadlines (Michael, 10 min)
+1. Verification of control sequences (Michael, 15 min)
+1. Implementation of control sequences for primary systems (Milica, 10 min)
+1. Case study (Milica, 10 min)
+1. Commercialization plan (Phil, 30 min)
+1. Next steps (5 min)
 
 # Minutes
 
