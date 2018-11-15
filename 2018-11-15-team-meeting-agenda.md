@@ -84,7 +84,7 @@ based on PR-1711. Chris responds that not too much should be different compared 
 Discussion of the purpose of validation. Lyn: people just want to understand what is going on - they are likely to disable sequences, so whatever helps them understand the sequences more easily should in theory improve the operation. Michael: Would flagging up (faulty operation) help? Or would it be better to train the operator. Lyn: sandbox - give an opportunity to test values.
 
 
-## Sequence translation tool
+## Sequence translation tool (Michael, 5 min)
 
 Michael presents slides: parsing graphics and language. The discussion on this develops later, after talking about commercialization plan.
 
@@ -111,5 +111,3 @@ Phil to organize a meeting (~mid December) to plan for the ASHRAE meeting in mid
 Milica to scope sequence differences in case study vs. OBC implementation package and reach out to team with any questions as needed.
 
 Paul and Phil to initiate discussion on commercialization plan, start reaching out to utilities, owners, organizations.
-
-* xxx
