@@ -26,7 +26,7 @@ Or an H.323/SIP room system:
 
 ## Slides
 
-Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2018-11-15-team/2018-11-15-obc-team-meeting.pdf
+Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2018-11-15-team
 
 ## Agenda
 
