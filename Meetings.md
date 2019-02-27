@@ -1,7 +1,7 @@
 Meetings
 ========
 
-* [Team meeting, Mar. 27, 2019](2019-03-27-team-meeting-agenda)
+* `Team meeting, Mar. 27, 2019. <2019-03-27-team-meeting-agenda>`_
 * `Team meeting, Nov. 15, 2018. <2018-11-15-team-meeting-agenda>`_
 * `Team meeting, July 12, 2018. <2018-07-12-team-meeting-agenda>`_
 * `Charrette, June 11, 2018. <2018-06-11-charrette-agenda>`_
