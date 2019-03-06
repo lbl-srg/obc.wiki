@@ -17,7 +17,6 @@ International numbers: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf
 Or an H.323/SIP room system:
 
 H.323:
-
     162.255.37.11 (US West)
     162.255.36.11 (US East)
     221.122.88.195 (China)
