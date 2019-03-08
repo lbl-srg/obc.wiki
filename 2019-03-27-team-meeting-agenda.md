@@ -26,7 +26,7 @@ Or an H.323/SIP room system:
 
 # Agenda
 
-* Upcoming deadlines (10 min)
+* Upcoming deadlines and time table (10 min)
 * Disseminate and discuss case study of office building in East Bay / primary sequences progress (30 min)
 * Update/discuss commercialization in general (30 min)
 * Plan for Haystack connect (5 min)
