@@ -27,8 +27,9 @@ Or an H.323/SIP room system:
 # Agenda
 
 * Upcoming deadlines (10 min)
-* Disseminate and discuss Oracle / primary sequences progress (30 min)
+* Disseminate and discuss case study of office building in East Bay / primary sequences progress (30 min)
 * Update/discuss commercialization in general (30 min)
-* Plan for the June ASHRAE meeting  (15 min) 
+* Plan for Haystack connect (5 min)
+* Plan for the June ASHRAE meeting  (10 min) 
 * Next steps (5 min)
 
