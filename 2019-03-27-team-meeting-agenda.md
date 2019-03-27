@@ -24,6 +24,10 @@ Or an H.323/SIP room system:
 
     SIP: 6614042296@zoomcrc.com
 
+# Slides
+
+Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2019-03-27-team
+
 # Agenda
 
 * Upcoming deadlines and time table (10 min)
