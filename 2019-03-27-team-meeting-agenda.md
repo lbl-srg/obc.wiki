@@ -43,7 +43,7 @@ Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2019-03
 1. Philip Haves
 1. Jianjun Hu
 1. Milica Grahovac
-1. Antoin Gautier
+1. Antoine Gautier
 1. Kun Zhang
 1. Lisa Rivalin
 1. Brent Eubanks
@@ -65,7 +65,7 @@ Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2019-03
 
 Michael explains the difference in implementing 1711 compared to G36 (increased complexity). Details the configurations that the team is working on at the moment. The team focuses on making the sequences modular and flexible. Ongoing: integration of top level controller, sequence development, sequence review on a staging branch.
 
-Antoin explains the current stage of the closed loop model implementation. 
+Antoine explains the current stage of the closed loop model implementation. 
 
 ### Sequence translation and control verification (10 min)
 
@@ -75,7 +75,7 @@ Michael explains the next steps in developing the prototype translator with subc
 
 Mark suggest a data driven chiller model and will provide model documentation.
 
-Antoin explains the time series comparison tool. It’s a C based software with a python implementation. Michael explains the use cases for the comparison tool. The external team initiates discussion on potential use cases. The tool can also be extended to allow stream data into it, Micheal elaborates on how that could be constructed.
+Antoine explains the time series comparison tool. It’s a C based software with a python implementation. Michael explains the use cases for the comparison tool. The external team initiates discussion on potential use cases. The tool can also be extended to allow stream data into it, Michael elaborates on how that could be constructed. 
 
 Kun reviews the potential optimal start algorithms. Phil mentions the challenges of comparing to proprietary blocks.
 
