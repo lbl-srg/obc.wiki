@@ -37,3 +37,68 @@ Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2019-03
 * Plan for Haystack connect and June ASHRAE meeting (10 min) 
 * Next steps (5 min)
 
+## Attendees
+
+1. Michael Wetter
+1. Philip Haves
+1. Jianjun Hu
+1. Milica Grahovac
+1. Antoin Gautier
+1. Kun Zhang
+1. Lisa Rivalin
+1. Brent Eubanks
+1. Mark Hydeman
+1. Gerry Hamilton
+1. Jay Santos
+1. Paul Ehrlich
+1. Rich Rockwood
+1. David Pritchard
+1. Caleb Clough
+1. Paul Switenki
+1. Aidan Parkinson
+1. Amy Shen
+1. Jim Kelsey
+
+## Minutes
+
+### Primary sequence implementation and 2nd case study of office building in East Bay (20 min)
+
+Michael explains the difference in implementing 1711 compared to G36 (increased complexity). Details the configurations that the team is working on at the moment. The team focuses on making the sequences modular and flexible. Ongoing: integration of top level controller, sequence development, sequence review on a staging branch.
+
+Antoin explains the current stage of the closed loop model implementation. 
+
+### Sequence translation and control verification (10 min)
+
+Jianjun presents the sequence translation tool that allows writing various types of documentation. It can be used as a bridge from Modelica to a commercial product line, to provide word output, to configure a control selection tool, create point lists.
+
+Michael explains the next steps in developing the prototype translator with subcontractors. Discussion develops about various platforms and potential limitations
+
+Mark suggest a data driven chiller model and will provide model documentation.
+
+Antoin explains the time series comparison tool. It’s a C based software with a python implementation. Michael explains the use cases for the comparison tool. The external team initiates discussion on potential use cases. The tool can also be extended to allow stream data into it, Micheal elaborates on how that could be constructed.
+
+Kun reviews the potential optimal start algorithms. Phil mentions the challenges of comparing to proprietary blocks.
+
+### Project milestones
+
+Michael announces the requested change in project scope and timeline (3rd case study is replaced with the update to the released G36 secondary sequences). Outlines the outstanding project tasks.
+
+### Update/discuss commercialization in general (30 min)
+
+Paul S. goes over the document the team developed. Seeks comment on the approach and how to reach out.
+
+Discussion on how to moderate the technology transfer (team - G36 committee). Michael suggests an electronic implementation (in CDL) that links to the Guideline. There will be ongoing discussion on that.  
+
+### Plan for Haystack connect and June ASHRAE meeting (10 min)
+
+### Next steps (5 min)
+
+Separate meeting on G36
+Jim to see who would be testing the verification of controls as part of commissioning.
+
+
+
+
+
+
+
