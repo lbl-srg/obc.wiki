@@ -30,10 +30,10 @@ Slides are posted at https://github.com/lbl-srg/obc/blob/master/meetings/2019-03
 
 # Agenda
 
-* Upcoming deadlines and time table (10 min)
-* Disseminate and discuss case study of office building in East Bay / primary sequences progress (30 min)
+* Primary sequence implementation and 2nd case study of office building in East Bay (20 min)
+* Sequence translation and control verification (10 min)
 * Update/discuss commercialization in general (30 min)
-* Plan for Haystack connect (5 min)
-* Plan for the June ASHRAE meeting  (10 min) 
+* Upcoming deadlines and time table (10 min)
+* Plan for Haystack connect and June ASHRAE meeting (10 min) 
 * Next steps (5 min)
 
