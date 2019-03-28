@@ -94,6 +94,7 @@ Discussion on how to moderate the technology transfer (team - G36 committee). Mi
 ### Next steps (5 min)
 
 Separate meeting on G36
+
 Jim to see who would be testing the verification of controls as part of commissioning.
 
 
