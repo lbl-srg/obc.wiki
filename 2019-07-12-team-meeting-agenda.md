@@ -1,6 +1,6 @@
 # Meeting access
 
-Date: July 16, 2019, 9:00-11:00 Pacific Time
+Date: July 12, 2019, 9:00-11:00 Pacific Time
 
 Dial-in information: https://lbnl.zoom.us/my/mwetter
 
@@ -26,7 +26,7 @@ Or an H.323/SIP room system:
 
 # Slides
 
-Slides will be posted at https://github.com/lbl-srg/obc/blob/master/meetings/2019-07-16-team
+Slides will be posted at https://github.com/lbl-srg/obc/blob/master/meetings/2019-07-12-team
 
 # Agenda
 
