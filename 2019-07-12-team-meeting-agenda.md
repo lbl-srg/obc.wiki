@@ -33,6 +33,7 @@ Slides will be posted at https://github.com/lbl-srg/obc/blob/master/meetings/201
 * Upcoming deadlines
 * Primary sequence implementation
 * CDL translation to product line
+* Proposing CDL as an ASHRAE Standard
 * Case study
 * Commercialization plan
 * Next steps
