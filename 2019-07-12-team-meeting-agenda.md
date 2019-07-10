@@ -32,9 +32,12 @@ Slides will be posted at https://github.com/lbl-srg/obc/blob/master/meetings/201
 
 * Upcoming deadlines
 * Primary sequence implementation
-* CDL translation to product line
-* Proposing CDL as an ASHRAE Standard
 * Case study
+* CDL
+  * Proposing CDL as an ASHRAE Standard
+  * Guideline 36 reference implementation in CDL
+  * CDL translation to English and to product line
+* Control sequence selection and configuration tool
 * Commercialization plan
 * Next steps
 
