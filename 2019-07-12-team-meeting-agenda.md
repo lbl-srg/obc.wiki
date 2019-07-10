@@ -30,16 +30,17 @@ Slides will be posted at https://github.com/lbl-srg/obc/blob/master/meetings/201
 
 # Agenda
 
-* Upcoming deadlines
-* Primary sequence implementation
-* Case study
-* CDL
+* 9:00 Upcoming deadlines
+* 9:15 Primary sequence implementation
+  * Implementation of RP 1711
+  * Case study
+* 9:35 CDL
   * Proposing CDL as an ASHRAE Standard
   * Guideline 36 reference implementation in CDL
   * CDL translation to English and to product line
-* Control sequence selection and configuration tool
-* Commercialization plan
-* Next steps
+* 10:10 Control sequence selection and configuration tool
+* 10:30 Commercialization plan
+* 10:45 Next steps
 
 ## Attendees
 
