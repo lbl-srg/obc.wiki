@@ -28,6 +28,8 @@ Or an H.323/SIP room system:
 
 Slides will be posted at https://github.com/lbl-srg/obc/blob/master/meetings/2019-07-12-team
 
+For sample CDL output in Word format, see https://github.com/lbl-srg/obc/blob/master/meetings/2019-07-12-team/cdl_parser_output.zip (Press the "Download" button and unzip the file.)
+
 # Agenda
 
 * 9:00 Upcoming deadlines
