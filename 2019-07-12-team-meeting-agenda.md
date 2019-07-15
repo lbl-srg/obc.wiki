@@ -121,7 +121,8 @@ Comments:
 Identified conferences:
 * [Energy Exchange](https://www.energy.gov/eere/femp/energy-exchange)
 * [ETCC (The Emerging Technologies Coordinating Council)](https://www.etcc-ca.com)
-* [Energy Innovation Summit](http://www.arpae-summit.com/Home)          
+* [Energy Innovation Summit](http://www.arpae-summit.com/Home)        
+  
 Other discussions : 
 * Think about the connection between OBC, demand flexibility and Grid-interactive Efficient Buildings (GEB) 
 * How to decide between MPC and rule-base controls?
