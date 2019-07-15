@@ -69,14 +69,22 @@ For sample CDL output in Word format, see https://github.com/lbl-srg/obc/blob/ma
 ## Minutes
 
 ### Progress update (20 min)
-- Primary Sequence
-- 1711
-- Case Study
+Project Phase 2:
+* More control sequences for boiler, DOAS, Radiant system, MPC, fault detection
+* Make CDL an ASHRAE and ISO standard
+* Provide to control vendors with assistance to develop translators for their particular control lines
+* Work with BRICK/Haystack models, create a conversion tool from CDL
+* Streamline communication of control sequences
+* Waiting for final CEC approval to end in October 2020
+
+Primary Sequence: 
+
+Case Study: 
 
 ### Control Sequence selection (35 min)
 - Proposing CDL as an ASHRAE Standard
 - Guideline 36 reference implementation in CDL
-- CDL translation to English and to product line
+- CDL translation to English and to a * product line
 
 ### Configuration tool (20 min)
 
