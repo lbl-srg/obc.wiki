@@ -68,11 +68,18 @@ For sample CDL output in Word format, see https://github.com/lbl-srg/obc/blob/ma
 
 ## Minutes
 
-### Progress update
-### Primary Sequence implementation
-### Case Study
-### Control Sequence selection and Configuration Tool
-### CDL Translation to product line
-### Commercialization plan
-### Next Steps
+### Progress update (20 min)
+- Primary Sequence
+- 1711
+- Case Study
 
+### Control Sequence selection (35 min)
+- Proposing CDL as an ASHRAE Standard
+- Guideline 36 reference implementation in CDL
+- CDL translation to English and to product line
+
+### Configuration tool (20 min)
+
+### Commercialization plan (15 min)
+
+### Next Steps (5 min)
