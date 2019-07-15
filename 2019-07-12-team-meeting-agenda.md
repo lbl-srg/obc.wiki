@@ -46,50 +46,50 @@ For sample CDL output in Word format, see https://github.com/lbl-srg/obc/blob/ma
 
 ## Attendees
 
-1. Michael Wetter - LBL
-1. Philip Haves - LBL
-1. Mary Ann Piette - LBL
-1. Jianjun Hu - LBL
-1. Milica Grahovac - LBL
-1. Antoine Gautier - LBL
-1. Kun Zhang - LBL
-1. Lisa Rivalin - LBL
-1. Nari Yoon - LBL
-1. Paul Ehrlich - Building Intelligence Group
-1. Rich Rockwood - Oracle 
-1. David Pritchard - Integral Group
-1. Jim Kelsey - kW Engineering
-1. Steve Taylor - Taylor Engineering LLC
-1. Dave Robin - BSC Softworks
-1. David Guerrant - Integral Group
-1. Paul Switenki - Arup
-1. William Casper-Ortiz - Integral Group
+1. **Michael Wetter** - LBL
+1. **Philip Haves** - LBL
+1. **Mary Ann Piette** - LBL
+1. **Jianjun Hu** - LBL
+1. **Milica Grahovac** - LBL
+1. **Antoine Gautier** - LBL
+1. **Kun Zhang** - LBL
+1. **Lisa Rivalin** - LBL
+1. **Nari Yoon** - LBL
+1. **Paul Ehrlich** - Building Intelligence Group
+1. **Rich Rockwood** - Oracle 
+1. **David Pritchard** - Integral Group
+1. **Jim Kelsey** - kW Engineering
+1. **Steve Taylor** - Taylor Engineering LLC
+1. **Dave Robin** - BSC Softworks
+1. **David Guerrant** - Integral Group
+1. **Paul Switenki** - Arup
+1. **William Casper-Ortiz** - Integral Group
 
 
 ## Minutes
 
 ### Progress update (20 min)
-Michael explained the projects milestone and progress:
+Michael Wetter explained the projects milestone and progress:
 
 **Phase 1**: extension approved to end in October 2020.     
-Waiting for official approval from DOE for phase 2 including PNNL
+Waiting for official approval from DOE for phase 2, DOE suggested to include other labs such as PNNL.
 
 Project **Phase 2** goals:
 * More control sequences for boiler, DOAS, Radiant system, MPC, fault detection
 * Make CDL an ASHRAE and ISO standard
 * Provide to control vendors with assistance to develop translators for their particular control lines
-* Work with BRICK/Haystack models, create a conversion tool from CDL
+* Wor on the connection with BRICK/Haystack models, create a conversion tool from
 * Streamline communication of control sequences  
 
 
 **Primary Sequence implementation**: 
 
-Milica presented the implementation approaches : sequences are implemented modularly and then generalized.  
-Questions: sequence breakdown to allow other types of controls? Michael to suggest to discuss with Dave Robin on the implementation of break points on the sequences (example: Freeze protection)
+Milica Grahovac presented the implementation approaches: sequences are implemented modularly and then generalized.  
+Questions: sequence breakdown to allow other types of controls? Michael suggested to discuss with Dave Robin on the implementation of breakpoints on the sequences (example: Freeze protection)
 
 **Case Study**: 
-* Waiting for the sequence to be implemented, hopefully fall 2019. 
-* Discussion with Rich to be scheduled. 
+* Waiting for the sequence to be implemented, hopefully, fall 2019. 
+* Discussion with Rich to be scheduled to learn more about the implementation process and understand what questions should be answered. 
 
 ### Control Sequence selection (35 min)
 **Proposing CDL as an ASHRAE Standard**
@@ -99,17 +99,31 @@ Questions: sequence breakdown to allow other types of controls? Michael to sugge
 * Standardization allows stability and consensus
 
 **Guideline 36 reference implementation in CDL**
-* Modelizing the sequences is a challenge because despite a correct documentation, the implementation doesn't seem to be tested. 
-* The ambition is to have a close formulation between English language and implementation of CDL.
-* Legal copyright matters needs to be discussed with ASHRAE
+* Modelizing the sequences is a challenge because even if the correct documentation is correct; the implementation doesn't seem to be tested. 
+* The ambition is to have a close formulation between English language and CDL application.
+* Legal copyright matters need to be discussed with ASHRAE
 
 **CDL translation to English and to a product line**
-* Dave Robin detailed his progress with the translation from CDL to ALC EIKON: created a program that reads the JSON, converts to an executable sequence and maps with CDL Block types. 
-* It's challenging to create graphics mapping because of layout (blocks, hierarchical links) consistency between languages. 
-
+* Dave Robin detailed his progress with the conversion from CDL to ALC EIKON: created a program that reads the JSON, converts to an executable sequence and maps with CDL Block types. 
+* It's challenging to develop graphics mapping because of layout (blocks, hierarchical links) consistency issues between languages. 
 
 ### Configuration tool (20 min)
+Antoine Gautier presented the control sequence selection and configuration tool.  
+Comments: 
+* People are familiar with the interface of CtrlSpecBuilder
+* Could be interesting to create a survey to collect requirements
 
 ### Commercialization plan (15 min)
+* It would be helpful to have more feedbacks
 
 ### Next Steps (5 min)
+* ASHRAE winter meeting (deadline for program discussion August 2) - 3 speakers (Steve, Paul, and Michael)
+Identified conferences:
+* [Energy Exchange](https://www.energy.gov/eere/femp/energy-exchange)
+* [ETCC (The Emerging Technologies Coordinating Council)](https://www.etcc-ca.com)
+* [Energy Innovation Summit](http://www.arpae-summit.com/Home) 
+Other discussions : 
+* Think about the connection between OBC, demand flexibility and Grid-interactive Efficient Buildings (GEB) 
+* How to decide between MPC and rule-base controls?
+* Organize of a workshop to engage with engineers on the field : for instance developments on continous commissionning
+* Automatize the verification process (that could be integrated to the existing tools)
