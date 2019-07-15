@@ -46,7 +46,25 @@ For sample CDL output in Word format, see https://github.com/lbl-srg/obc/blob/ma
 
 ## Attendees
 
-xxx
+1. Michael Wetter
+1. Philip Haves
+1: Mary Ann Piette
+1. Jianjun Hu
+1. Milica Grahovac
+1. Antoine Gautier
+1. Kun Zhang
+1. Lisa Rivalin
+1. Nari Yoon
+1. Paul Ehrlich
+1. Rich Rockwood
+1. David Pritchard
+1. Jim Kelsey
+1. Steve Taylor
+1. David Robin
+1. David Guerrant
+1. Paul Switenki
+1. William Casper-Ortiz
+
 
 ## Minutes
 
