@@ -78,7 +78,7 @@ Project **Phase 2** goals:
 * More control sequences for boiler, DOAS, Radiant system, MPC, fault detection
 * Make CDL an ASHRAE and ISO standard
 * Provide to control vendors with assistance to develop translators for their particular control lines
-* Wor on the connection with BRICK/Haystack models, create a conversion tool from
+* Work on the connection with BRICK/Haystack models, create a conversion tool from
 * Streamline communication of control sequences  
 
 
