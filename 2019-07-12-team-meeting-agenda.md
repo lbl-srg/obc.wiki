@@ -48,7 +48,7 @@ For sample CDL output in Word format, see https://github.com/lbl-srg/obc/blob/ma
 
 1. Michael Wetter
 1. Philip Haves
-1: Mary Ann Piette
+1. Mary Ann Piette
 1. Jianjun Hu
 1. Milica Grahovac
 1. Antoine Gautier
