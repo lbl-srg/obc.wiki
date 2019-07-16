@@ -118,6 +118,7 @@ Comments:
 
 ### Next Steps (5 min)
 * ASHRAE winter meeting (deadline for program discussion August 2) - 3 speakers (Steve, Paul, and Michael)
+
 Identified conferences:
 * [Energy Exchange](https://www.energy.gov/eere/femp/energy-exchange)
 * [ETCC (The Emerging Technologies Coordinating Council)](https://www.etcc-ca.com)
