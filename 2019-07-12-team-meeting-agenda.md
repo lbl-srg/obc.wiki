@@ -78,14 +78,14 @@ Project **Phase 2** goals:
 * More control sequences for boiler, DOAS, Radiant system, MPC, fault detection
 * Make CDL an ASHRAE and ISO standard
 * Provide to control vendors with assistance to develop translators for their particular control lines
-* Work on the connection with BRICK/Haystack models, create a conversion tool from
+* Work on the connection with BRICK/Haystack models, create a conversion tool
 * Streamline communication of control sequences  
 
 
 **Primary Sequence implementation**:
 
 Milica Grahovac presented the implementation approaches: sequences are implemented modularly and then generalized.  
-Questions: sequence breakdown to allow other types of controls? Michael suggested to discuss with Dave Robin on the implementation of breakpoints on the sequences (example: Freeze protection)
+Questions: sequence breakdown to allow other types of controls? Michael suggested discussing with Dave Robin on the implementation of breakpoints on the sequences (example: Freeze protection)
 
 **Case Study**:
 * Waiting for the sequence to be implemented, hopefully, fall 2019.
@@ -95,7 +95,7 @@ Questions: sequence breakdown to allow other types of controls? Michael suggeste
 **Proposing CDL as an ASHRAE Standard**
 * CDL can be seen as a digital twin for commissioning and verification for control vendors to make sure they conform to the guideline sequences.
 * Steve Taylor will be leading the standard committee.
-* The standardization would not be static and allow vendors to extend it. The standard can evolve as a language extension
+* The standardization would not be static and allow vendors to extend it. The standard can evolve as a language extension.
 * Standardization allows stability and consensus
 
 **Guideline 36 reference implementation in CDL**
@@ -126,6 +126,6 @@ Identified conferences:
 
 Other discussions :
 * Think about the connection between OBC, demand flexibility and Grid-interactive Efficient Buildings (GEB)
-* How to decide between MPC and rule-base controls?
-* Organize of a workshop to engage with engineers on the field : for instance developments on continuous commissioning
-* Automatize the verification process (that could be integrated to the existing tools)
+* How to decide between MPC and rule-based controls?
+* Organize a workshop to engage with engineers on the field: for instance developments on continuous commissioning
+* Automatize the verification process (that could be integrated into the existing tools)
