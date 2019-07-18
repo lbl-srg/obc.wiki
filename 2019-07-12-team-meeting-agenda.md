@@ -69,7 +69,7 @@ For sample CDL output in Word format, see https://github.com/lbl-srg/obc/blob/ma
 ## Minutes
 
 ### Progress update (20 min)
-Michael Wetter explained the projects milestone and progress:
+Michael Wetter explained the project's milestones and progress:
 
 **Phase 1**: extension approved by DOE to end in October 2020, CEC approval expected soon.
 Waiting for official approval from DOE for phase 2, PNNL will join the team.
@@ -77,15 +77,15 @@ Waiting for official approval from DOE for phase 2, PNNL will join the team.
 Project **Phase 2** goals:
 * More control sequences for boiler, DOAS, Radiant system, MPC, fault detection
 * Make CDL an ASHRAE and ISO standard
-* Provide to control vendors with assistance to develop translators for their particular control lines
+* Provide the control vendors with assistance to develop translators for their particular control lines
 * Work on the connection with BRICK/Haystack models, create a conversion tool
 * Streamline communication of control sequences  
 
 
 **Primary Sequence implementation**:
 
-Milica Grahovac presented the implementation approaches: sequences are implemented modularly and then generalized.  
-Questions: sequence breakdown to allow other types of controls? Michael suggested discussing with Dave Robin on the implementation of breakpoints on the sequences (example: Freeze protection)
+Milica Grahovac presented the implementation approaches: sequences are implemented in a modular way and then generalized.  
+Questions: sequence breakdown to allow other types of controls? Michael suggested discussing with Dave Robin on the implementation of breakpoints on the sequences (example: Freeze protection).
 
 **Case Study**:
 * Waiting for the sequence to be implemented, hopefully, fall 2019.
@@ -96,10 +96,10 @@ Questions: sequence breakdown to allow other types of controls? Michael suggeste
 * CDL can be seen as a digital twin for commissioning and verification for control vendors to make sure they conform to the guideline sequences.
 * Steve Taylor will be leading the standard committee.
 * The standardization would not be static and allow vendors to extend it. The standard can evolve as a language extension.
-* Standardization allows stability and consensus
+* Standardization allows stability and consensus.
 
 **Guideline 36 reference implementation in CDL**
-* Modelizing the sequences is a challenge because even if the documentation is correct; the implementation doesn't seem to be tested.
+* Modeling the sequences is a challenge because even if the documentation is correct, the implementation doesn't seem to be tested.
 * The ambition is to have a close formulation between English language and CDL application.
 * Legal copyright matters need to be discussed with ASHRAE. Term sheet in review at LBL before being shared with ASHRAE.
 
@@ -110,11 +110,11 @@ Questions: sequence breakdown to allow other types of controls? Michael suggeste
 ### Configuration tool (20 min)
 Antoine Gautier presented the control sequence selection and configuration tool.  
 Comments:
-* People are familiar with the interface of CtrlSpecBuilder
+* People are familiar with the interface of [CtrlSpecBuilder](https://www.ctrlspecbuilder.com)
 * Could be interesting to create a survey to collect requirements
 
 ### Commercialization plan (15 min)
-* It would be helpful to have more feedbacks
+* It would be helpful to have more feedback
 
 ### Next Steps (5 min)
 * ASHRAE winter meeting (deadline for program discussion August 2) - 3 speakers (Steve, Paul, and Michael)
@@ -128,4 +128,4 @@ Other discussions :
 * Think about the connection between OBC, demand flexibility and Grid-interactive Efficient Buildings (GEB)
 * How to decide between MPC and rule-based controls?
 * Organize a workshop to engage with engineers on the field: for instance developments on continuous commissioning
-* Automatize the verification process (that could be integrated into the existing tools)
+* Automate the verification process (that could be integrated into the existing tools)
