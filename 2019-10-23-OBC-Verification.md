@@ -1,5 +1,3 @@
-## 10/23 OBC Verification
-
 [Hwakong Cheng (Taylor Eng.), Antoine Gautier (LBL, writing), Dave Guerrant (Integral), Philip Haves (LBL), Jim Kelsey (KW Eng.), William Casper-Ortiz (Integral), Jay Santos (Facility Dynamics), Paul Switenki (Arup), David Pritchard (Arup)]
 
 ### Need for a "sandbox" testing of control sequences?
