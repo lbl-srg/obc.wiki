@@ -1,6 +1,7 @@
 Meetings
 ========
 
+* `Workshop, March 5, 2020. <2020-03-05-workshop-agenda>`_
 * `Team meeting, July 12, 2019. <2019-07-12-team-meeting-agenda>`_
 * `Team meeting, Mar. 27, 2019. <2019-03-27-team-meeting-agenda>`_
 * `Team meeting, Nov. 15, 2018. <2018-11-15-team-meeting-agenda>`_
