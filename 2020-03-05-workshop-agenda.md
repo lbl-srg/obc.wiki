@@ -16,7 +16,7 @@ the Control Description Language.
   * Goal of OpenBuildingControl
   * Control Description Language
   * Resources
-* 9:40 Demo - How to implement a sequence using CDL (Milica)
+* 9:40 Demo - How to implement a sequence using CDL (Michael)
 * 10:20 Break
 * 10:30 Export of sequence (Jianjun)
   * Demo
