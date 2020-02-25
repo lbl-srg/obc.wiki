@@ -26,7 +26,7 @@ the Control Description Language.
   * Implementation of a sequence for a heating system, using an existing HVAC model.
 * 11:30 Lunch at the cafeteria
 * 12:30 Development - How to contribute a sequence
-  * Guidelines (Michael)
+  * [Guidelines](https://simulationresearch.lbl.gov/modelica/userGuide/development.html#control-sequences-using-the-control-description-language) (Michael)
   * Documentation (Jianjun)
   * Testing and integration into Continuous Integration Testing framework (Kun)
   * Git workflow (Kun)
