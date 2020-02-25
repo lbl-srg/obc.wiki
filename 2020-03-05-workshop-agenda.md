@@ -2,7 +2,7 @@
 
 Date: March 5, 2020, 9:00-17:00 Pacific Time
 
-Room: TBD (at LBL)
+Room: LBNL, Buildings 90, Room 1144
 
 This meeting is by invitation only.
 The goal is to get team members up to speed in how to
