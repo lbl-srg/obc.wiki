@@ -1,0 +1,41 @@
+Due to limited bandwidth that we may have at the workshop location,
+the software below should be downloaded and installed prior to the workshop.
+
+While your computer is busy downloading and installing the software, 
+you are invited to watch the following video:
+https://www.youtube.com/watch?v=-mvEUuc-sWE
+
+Dymola 2020x
+===========
+
+As this is a very large download, it is important to download and install Dymola and the compiler prior to the workshop. 
+
+Windows
+-------
+
+Install Dymola 2020x `trial version from Dassault <http://www.3ds.com/products-services/catia/products/dymola/trial-version/>`_.
+The instructions to access the non-trial license for the training will be sent by email.
+
+Dymola requires the installation of a C/C++ compiler.
+We suggest to use Visual Studio Express 2013, https://www.microsoft.com/en-us/download/details.aspx?id=48131.
+Please note that Visual Studio Express 2015 (latest version) does not work with Dymola 2017.
+
+See http://www.3ds.com/products-services/catia/products/dymola/c-compiler/ for more information.
+Please also see the Dymola release notes for the compiler installation, which can be
+accessed by opening Dymola and selecting "Help -> Documentation" and selecting "Dymola Release Notes".
+
+Buildings library
+=================
+
+Please download the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
+
+modelica-json
+=============
+
+Please download the latest version from the `development master <https://github.com/lbl-srg/modelica-json/archive/master.zip>`_. Installation instructions can be found `here <https://lbl-srg.github.io/modelica-json/>`_.
+
+Python and Python based workflow automation tools
+=================================================
+
+BuildingsPy
+  The `BuildingsPy package <http://simulationresearch.lbl.gov/modelica/buildingspy/index.html>`_ provides functions to run Modelica simulations using Dymola and process their output files. Participants can follow installation instructions on the webpage.

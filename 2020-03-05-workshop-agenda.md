@@ -9,6 +9,14 @@ The goal is to get team members up to speed in how to
 implement, contribute and test control sequences using
 the Control Description Language.
 
+# Slides
+
+Slides are posted at https://github.com/lbl-srg/obc/tree/master/meetings/2020-03-05-workshop
+
+# Software installation
+
+Please `install the softwares<2020-03-05-workshop-software-installation>`_ prior the workshop
+
 # Agenda
 
 * 9:00 Welcome/Introductions
