@@ -15,7 +15,7 @@ Slides are posted at https://github.com/lbl-srg/obc/tree/master/meetings/2020-03
 
 # Software installation
 
-Please `install the softwares <2020-03-05-workshop-software-installation>`_ prior the workshop.
+Please [install the softwares](https://github.com/lbl-srg/obc/wiki/2020-03-05-workshop-software-installation) prior the workshop.
 
 # Agenda
 
