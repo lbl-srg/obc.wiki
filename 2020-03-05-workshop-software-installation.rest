@@ -5,6 +5,12 @@ While your computer is busy downloading and installing the software,
 you are invited to watch the following video:
 https://www.youtube.com/watch?v=-mvEUuc-sWE
 
+
+Set up GitHub
+=============
+
+Download github desktop from https://git-scm.com/downloads and creat your GitHub account.
+
 Dymola 2020x
 ===========
 
@@ -37,5 +43,9 @@ Please download the latest version from the `development master <https://github.
 Python and Python based workflow automation tools
 =================================================
 
+Anaconda
+  Download and install from the link: https://www.anaconda.com/distribution/#download-section.
+
 BuildingsPy
-  The `BuildingsPy package <http://simulationresearch.lbl.gov/modelica/buildingspy/index.html>`_ provides functions to run Modelica simulations using Dymola and process their output files. Participants can follow installation instructions on the webpage.
+  The `BuildingsPy package <http://simulationresearch.lbl.gov/modelica/buildingspy/index.html>`_ provides functions to run Modelica simulations
+  using Dymola and process their output files. Participants can follow installation instructions on the webpage.
