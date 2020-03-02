@@ -23,8 +23,7 @@ Install Dymola 2020x `trial version from Dassault <http://www.3ds.com/products-s
 The instructions to access the non-trial license for the training will be sent by email.
 
 Dymola requires the installation of a C/C++ compiler.
-We suggest to use Visual Studio Express 2013, https://www.microsoft.com/en-us/download/details.aspx?id=48131.
-Please note that Visual Studio Express 2015 (latest version) does not work with Dymola 2017.
+We suggest to use Visual Studio Express 2013, https://visualstudio.microsoft.com/vs/older-downloads/.
 
 See http://www.3ds.com/products-services/catia/products/dymola/c-compiler/ for more information.
 Please also see the Dymola release notes for the compiler installation, which can be
