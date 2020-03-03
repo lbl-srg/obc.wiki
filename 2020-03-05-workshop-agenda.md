@@ -31,7 +31,7 @@ Please [install the software](https://github.com/lbl-srg/obc/wiki/2020-03-05-wor
   * Process
   * Gaps and where we need contributions
 * 10:50 Hands-on training (Michael)
-  * Implementation of a sequence for a heating system, using an existing HVAC model.
+  * Implementation of a sequence for a heating system, using an existing HVAC model. See https://github.com/lbl-srg/obc/blob/master/meetings/2020-03-05-workshop/tutorial.zip
 * 11:30 Lunch at the cafeteria
 * 12:30 Development - How to contribute a sequence
   * [Guidelines](https://simulationresearch.lbl.gov/modelica/userGuide/development.html#control-sequences-using-the-control-description-language) (Michael)
