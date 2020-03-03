@@ -11,7 +11,7 @@ the Control Description Language.
 
 # Slides
 
-Slides are posted at https://github.com/lbl-srg/obc/tree/master/meetings/2020-03-05-workshop.
+Slides and instructions for the tutorial are posted at https://github.com/lbl-srg/obc/tree/master/meetings/2020-03-05-workshop.
 
 # Software installation
 
