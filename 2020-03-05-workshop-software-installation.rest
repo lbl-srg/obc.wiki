@@ -9,7 +9,11 @@ https://www.youtube.com/watch?v=-mvEUuc-sWE
 Set up GitHub
 =============
 
-Download github desktop from https://git-scm.com/downloads and create your GitHub account.
+Git
+  Download and install Git on your machine from https://git-scm.com/downloads 
+  
+Github
+  Create a your GitHub account at https://github.com/.
 
 Dymola 2020x
 ===========
