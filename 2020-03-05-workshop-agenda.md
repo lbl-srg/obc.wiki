@@ -49,3 +49,4 @@ Please [install the software](https://github.com/lbl-srg/obc/wiki/2020-03-05-wor
     * Export specification of the sequence (Jianjun)
 * 16:45 Next steps and feedback (all)
 * 17:00 Adjourn
+* 18:00 Dinner (location TBD)
