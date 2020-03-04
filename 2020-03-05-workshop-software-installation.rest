@@ -33,15 +33,15 @@ See http://www.3ds.com/products-services/catia/products/dymola/c-compiler/ for m
 Please also see the Dymola release notes for the compiler installation, which can be
 accessed by opening Dymola and selecting "Help -> Documentation" and selecting "Dymola Release Notes".
 
-Buildings library
-=================
-
-Please download the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
-
 modelica-json
 =============
 
 Please download the latest version from the `development master <https://github.com/lbl-srg/modelica-json/archive/master.zip>`_. Installation instructions can be found `here <https://lbl-srg.github.io/modelica-json/>`_.
+
+Buildings library
+=================
+
+Please download the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
 
 Python and Python based workflow automation tools
 =================================================
