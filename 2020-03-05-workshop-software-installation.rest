@@ -1,11 +1,6 @@
 Due to limited bandwidth that we may have at the workshop location,
 the software below should be downloaded and installed prior to the workshop.
 
-While your computer is busy downloading and installing the software, 
-you are invited to watch the following video:
-https://www.youtube.com/watch?v=-mvEUuc-sWE
-
-
 Set up GitHub
 =============
 
